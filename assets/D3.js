@@ -117,7 +117,7 @@ for (let i = 0; i < starWarsCharacters.length; i++) {
   const character = starWarsCharacters[i];
   charactersNames.push(character.name);
 }
-console.log(charactersNames);
+console.log("Personaggi: ", charactersNames);
 
 /* ESERCIZIO 3
   Seguendo i passaggi precedenti crea un nuovo array chiamato "femaleCharacters" e inserisci al suo interno tutti gli oggetti femminili.
@@ -131,17 +131,46 @@ for (let i = 0; i < starWarsCharacters.length; i++) {
     femaleCharacters.push(character.name);
   }
 }
-console.log(femaleCharacters);
+console.log("Personaggi femminili: ", femaleCharacters);
 
 /* ESERCIZIO 4
   Crea un oggetto "eyeColor" che abbia le seguenti proprietà: blue, yellow, brown, red, blue-gray.
   Ad ognuna di queste proprietà assegna come valore un array vuoto.
 */
 
+eyeColor = {
+  blue: [],
+  yellow: [],
+  brown: [],
+  red: [],
+  "blue-gray": [],
+};
+
 /* ESERCIZIO 5
   Utilizza uno switch statement per inserire uno ad uno gli oggetti dei personaggi di "starWarsCharacters" negli array relativi al colore degli occhi precedentemente creati.
   Ogni personaggio dovrà finire nell'array corrispondente al suo colore degli occhi (al valore della sua proprietà "eye_color").
 */
+
+for (let i = 0; i < starWarsCharacters.length; i++) {
+  const character = starWarsCharacters[i];
+  switch (character.eye_color) {
+    case "blue":
+      eyeColor.blue.push(character.name);
+      break;
+    case "yellow":
+      eyeColor.yellow.push(character.name);
+      break;
+    case "brown":
+      eyeColor.brown.push(character.name);
+      break;
+    case "red":
+      eyeColor.red.push(character.name);
+      break;
+    case "blue-gray":
+      eyeColor["blue-gray"].push(character.name);
+  }
+}
+console.log(eyeColor);
 
 /* ESERCIZIO 6
   Usa un while loop per calcolare la massa totale dell'equipaggio. Salvala in una variabile chiamata "crewMass".
