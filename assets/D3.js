@@ -245,3 +245,6 @@ console.log(femaleCharacters);
 /* --EXTRA-- ESERCIZIO 10
   Crea una funzionalità che selezioni un elemento casuale dall'array "starWarsCharacters" e ne stampi in console le proprietà in modo discorsivo (a tuo piacimento).
 */
+
+const randomCharacters = Math.floor(Math.random() * starWarsCharacters.length);
+console.log("Random characters", randomCharacters, starWarsCharacters[randomCharacters]);
