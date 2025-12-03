@@ -229,6 +229,19 @@ console.table(starWarsCharacters);
   Una volta fatto crea un console.log per controllare la proprietà length di "charactersNames" prima e dopo l'operazione.
 */
 
+for (let i = 0; i < starWarsCharacters.length; i++) {
+  const character = starWarsCharacters[i];
+  if (femaleCharacters[0] === charactersNames[i]) {
+    charactersNames.splice([i], 1);
+  } else if (femaleCharacters[1] === charactersNames[i]) {
+    charactersNames.splice([i], 1);
+  }
+  console.log(i, charactersNames[i]);
+}
+
+console.log(charactersNames);
+console.log(femaleCharacters);
+
 /* --EXTRA-- ESERCIZIO 10
   Crea una funzionalità che selezioni un elemento casuale dall'array "starWarsCharacters" e ne stampi in console le proprietà in modo discorsivo (a tuo piacimento).
 */
